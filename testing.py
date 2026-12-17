@@ -1,9 +1,6 @@
 def hello():
-    """""
-    this is demo
-    """""
+    """This is demo."""
     return "hello dosto"
 
 
-hello
-
+print(hello())
